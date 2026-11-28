@@ -235,7 +235,8 @@ ordena pela chave e trata os **blocos empatados**:
 
 1. **Duas** equipes empatadas em tudo: vale o **confronto direto** (`vencedorConfronto`).
 2. **Só no Society** (28/11/2026, decisão da organização): persistindo, **menos cartões vermelhos e, depois, menos
-   amarelos** (`disciplina`); os que empatam também nos cartões seguem para o sorteio, só entre si.
+   amarelos** (`disciplina`); os que empatam também nos cartões seguem para o sorteio, só entre si. A classificação do Society mostra
+   os cartões de cada time (coluna **Cart.**: amarelos e vermelhos).
 3. **Três ou mais** (ou duas com o confronto empatado, e no Society também iguais nos cartões): o bloco vai para
    **sorteio**. A chave do sorteio é `esp|grupo|ids-ordenados|valores-dos-critérios`; se existir em
    `estado.sorteios`, vale a ordem guardada (critério "sorteio"); se não, a tabela devolve o empate em `empates` e a tela
